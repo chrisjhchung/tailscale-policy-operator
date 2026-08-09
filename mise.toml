@@ -1,0 +1,8 @@
+[tools]
+golang = '1.26'
+
+[env]
+NODE_ENV = 'development'
+
+[tasks.dev]
+run = 'go run ./cmd/tailscale-policy-operator'
